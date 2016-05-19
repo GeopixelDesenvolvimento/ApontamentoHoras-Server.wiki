@@ -6,29 +6,23 @@ Criar o banco de dados MySQL executando o seguinte comando:
 
 Após a criação do banco será necessário a criação das tabelas abaixo:
 
-`
-CREATE TABLE Atividade
 
-(
+     CREATE TABLE Atividade(
 
-    Id_Atividade NOT NULL, int,
+     Id_Atividade NOT NULL, int,
 
-    Atividade NOT, NULL,VARCHER (255));`
+     Atividade NOT, NULL,VARCHER (255));`
 
-`
-CREATE TABLE Projeto
 
-(
+     CREATE TABLE Projeto(
 
-    Id_Atividade NOT NULL, int,
+     Id_Atividade NOT NULL, int,
 
-    Atividade NOT, NULL,VARCHER (255));`
+     Atividade NOT, NULL,VARCHER (255));`
 
-`
 
-CREATE TABLE Sessao
 
-(
+    CREATE TABLE Sessao(
 
     Id_Sessao NOT NULL, int,
 
