@@ -11,14 +11,14 @@ Após a criação do banco será necessário a criação das tabelas abaixo:
 
      Id_Atividade NOT NULL, int,
 
-     Atividade NOT, NULL,VARCHER (255));`
+     Atividade NOT, NULL,VARCHER (255));
 
 
      CREATE TABLE Projeto(
 
      Id_Atividade NOT NULL, int,
 
-     Atividade NOT, NULL,VARCHER (255));`
+     Atividade NOT, NULL,VARCHER (255));
 
 
 
@@ -50,4 +50,4 @@ Após a criação do banco será necessário a criação das tabelas abaixo:
 
     Hora_Fim, NOT NULL, VARCHAR (255),
 
-    HoraSystem_Fim, NOT NULL, VARCHAR (255));`
+    HoraSystem_Fim, NOT NULL, VARCHAR (255));
