@@ -94,15 +94,15 @@ Após alterada as configurações click na opção salvar para que as mesmas se 
 
 A configuração do mysql em projetos do tipo maven é um pouco diferente da configuração padrão que você baixa uma versão jar do conector do mysql e acrescenta no projeto, para que a configuração seja válida é necessário acrescentar a dependência abaixo no arquivo pom.xml que fica na pasta Java Resources – src/main/Java:
 
- <dependency>
+       <dependency>
 
-	<groupId>mysql</groupId>
+	        <groupId>mysql</groupId>
 
-	<artifactId>mysql-connector-java</artifactId>
+	        <artifactId>mysql-connector-java</artifactId>
 
-	<version>5.1.38</version>
+	        <version>5.1.38</version>
 
-</dependency>
+        </dependency>
 
 Após acrescentado esta dependência no arquivo acima citado clique com o botão direto do mouse no projeto-Server - opção Run As – 6 Maven Clean, após realizada a limpeza do maven cline novamente com o botão direito do mouse no projeto-server - opção – 8 maven Install.
 Feito estes procedimentos a dependência do conector mysql será instalada ao projeto.
