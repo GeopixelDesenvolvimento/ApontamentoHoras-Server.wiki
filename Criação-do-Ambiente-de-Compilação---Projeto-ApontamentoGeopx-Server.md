@@ -39,17 +39,18 @@ Então vamos criar um projeto pré-configurado em Jersey para facilitar a criaç
 Digite no filtro Jersey
 Selecione a template **jersey-quickstart-webapp**
 
- Dica: Se você não ver esta opção é por que está template (Archetype) não está registrada. Para isso selecione o botão 
-*Add Archetype* e preencha na caixa de diálogo que aparecerá a opção:
+     Dica: Se você não ver esta opção é por que está template (Archetype) não está registrada. Para isso selecione o botão 
+     *Add Archetype* e preencha na caixa de diálogo que aparecerá a opção:
 
     Archetype Group Id: org.glassfish.jersey.archetypes
 
     Archetype Artifact Id: jersey-quickstart-webapp
 
     Archetype Version: 2.22
-2.22 é a versão atual quando foi escrita esta documentação.
+    
+    2.22 é a versão atual quando foi escrita esta documentação.
 
-Selecione OK, para registrar esta template. Agora você irá localizar a mesma.
+    Selecione OK, para registrar esta template. Agora você irá localizar a mesma.
 
 Agora você está pronto para cadastrar os detalhes do seu novo projeto.
 
